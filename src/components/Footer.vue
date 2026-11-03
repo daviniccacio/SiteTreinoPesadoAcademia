@@ -3,8 +3,8 @@
     <div class="mx-auto max-w-6xl px-5">
       <div class="grid gap-10 md:grid-cols-12 items-start">
 
-        <!-- Coluna 1: Marca & Apresentação -->
-        <div class="space-y-4 md:col-span-5">
+        <!-- Coluna 1: Marca & Apresentação (4 Colunas) -->
+        <div class="space-y-4 md:col-span-4">
           <!-- Logótipo Oficial -->
           <a href="#topo" class="inline-block transition-transform hover:scale-105 duration-300">
             <img 
@@ -31,8 +31,8 @@
           </div>
         </div>
 
-        <!-- Coluna 2: Navegação Rápida -->
-        <div class="space-y-3 md:col-span-3">
+        <!-- Coluna 2: Navegação Rápida (2 Colunas) -->
+        <div class="space-y-3 md:col-span-2">
           <h2 class="font-display text-xs font-bold uppercase tracking-wider text-primary">Navegação</h2>
           <ul class="space-y-2 text-xs text-muted-foreground">
             <li>
@@ -40,7 +40,7 @@
                 href="#planos"
                 class="inline-flex items-center gap-1.5 transition-all duration-200 hover:text-primary hover:translate-x-1"
               >
-                <span>•</span> Planos e Preços
+                <span>•</span> Planos
               </a>
             </li>
             <li>
@@ -48,7 +48,7 @@
                 href="#aplicativo"
                 class="inline-flex items-center gap-1.5 transition-all duration-200 hover:text-primary hover:translate-x-1"
               >
-                <span>•</span> Aplicativo Oficial
+                <span>•</span> Aplicativo
               </a>
             </li>
             <li>
@@ -56,7 +56,7 @@
                 href="#avaliacoes"
                 class="inline-flex items-center gap-1.5 transition-all duration-200 hover:text-primary hover:translate-x-1"
               >
-                <span>•</span> Avaliações de Alunos
+                <span>•</span> Avaliações
               </a>
             </li>
             <li>
@@ -64,7 +64,7 @@
                 href="#duvidas"
                 class="inline-flex items-center gap-1.5 transition-all duration-200 hover:text-primary hover:translate-x-1"
               >
-                <span>•</span> Dúvidas Frequentes
+                <span>•</span> Dúvidas
               </a>
             </li>
             <li>
@@ -72,17 +72,48 @@
                 href="#local"
                 class="inline-flex items-center gap-1.5 transition-all duration-200 hover:text-primary hover:translate-x-1"
               >
-                <span>•</span> Como Chegar
+                <span>•</span> Localização
               </a>
             </li>
           </ul>
         </div>
 
-        <!-- Coluna 3: Canais Oficiais -->
-        <div class="space-y-3 md:col-span-4">
+        <!-- Coluna 3: Privacidade & Legal (3 Colunas - Nova) -->
+        <div class="space-y-3 md:col-span-3">
+          <h2 class="font-display text-xs font-bold uppercase tracking-wider text-primary">Privacidade & Legal</h2>
+          <ul class="space-y-2 text-xs text-muted-foreground">
+            <li>
+              <router-link 
+                to="/politica-de-privacidade/site"
+                class="inline-flex items-center gap-1.5 transition-all duration-200 hover:text-primary hover:translate-x-1"
+              >
+                <span>•</span> Privacidade do Site
+              </router-link>
+            </li>
+            <li>
+              <router-link 
+                to="/politica-de-privacidade/app"
+                class="inline-flex items-center gap-1.5 transition-all duration-200 hover:text-primary hover:translate-x-1"
+              >
+                <span>•</span> Privacidade do App
+              </router-link>
+            </li>
+            <li>
+              <router-link 
+                to="/exclusao-de-conta"
+                class="inline-flex items-center gap-1.5 transition-all duration-200 hover:text-primary hover:translate-x-1"
+              >
+                <span>•</span> Exclusão de Conta
+              </router-link>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Coluna 4: Canais Oficiais (3 Colunas) -->
+        <div class="space-y-3 md:col-span-3">
           <h2 class="font-display text-xs font-bold uppercase tracking-wider text-primary">Canais Oficiais</h2>
           <ul class="space-y-2.5 text-xs text-muted-foreground">
-            <!-- WhatsApp (Corrigido) -->
+            <!-- WhatsApp -->
             <li>
               <a 
                 href="https://wa.me/5599984079671?text=Ol%C3%A1!" 
@@ -95,7 +126,7 @@
                     <path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981z"/>
                   </svg>
                 </div>
-                <span>Atendimento via WhatsApp</span>
+                <span>Atendimento WhatsApp</span>
               </a>
             </li>
 
@@ -129,7 +160,7 @@
                     <path d="M3.6 1.8 13.8 12 3.6 22.2c-.4-.2-.6-.6-.6-1.1V2.9c0-.5.2-.9.6-1.1Zm11.3 11.3 2.4 2.4-11 6.3 8.6-8.7Zm3.6-3.6 2.8 1.6c.8.5.8 1.4 0 1.9l-2.8 1.6-2.6-2.6 2.6-2.5ZM6.3 2.2l11 6.3-2.4 2.4-8.6-8.7Z" />
                   </svg>
                 </div>
-                <span>Baixar App na Google Play</span>
+                <span>App na Google Play</span>
               </a>
             </li>
           </ul>
@@ -140,7 +171,7 @@
       <!-- Divisor e Copyright -->
       <div class="mt-12 flex flex-col items-center justify-between gap-4 border-t border-border/50 pt-8 sm:flex-row text-xs text-muted-foreground">
         <p>© 2026 Treino Pesado Academia. Todos os direitos reservados.</p>
-        <p>Desenvolvido por <a href="https://github.com/daviniccacio" target="_blank" rel="noopener noreferrer" class="text-primary hover:underline">Davi Nicacio</a></p>
+        <p>Desenvolvido por <a href="https://github.com/daviniccacio" target="_blank" rel="noopener noreferrer" class="text-primary hover:underline font-medium">Davi Nicacio</a></p>
 
         <a 
           href="#topo"
