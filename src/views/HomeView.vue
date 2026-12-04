@@ -3,23 +3,13 @@
     <!-- Barra de Navegação Superior -->
     <Navbar />
 
-    <main class="space-y-4">
+    <main>
       <!-- 1. Hero / Destaque Principal -->
       <SectionTransition type="fade-up">
         <HeroSection />
       </SectionTransition>
 
-      <!-- 2. Contador / Estatísticas Rápidas -->
-      <SectionTransition type="fade-up">
-        <StatsTicker />
-      </SectionTransition>
-
-      <!-- 3. Estrutura da Academia -->
-      <SectionTransition type="fade-up">
-        <StructureSection />
-      </SectionTransition>
-
-      <!-- 4. Tabela de Planos e Preços -->
+      <!-- 2. Tabela de Planos e Preços -->
       <SectionTransition type="fade-up">
         <PricingSection />
       </SectionTransition>

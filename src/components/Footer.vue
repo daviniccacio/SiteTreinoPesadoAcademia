@@ -1,6 +1,6 @@
 <template>
-  <footer class="border-t border-border bg-background/95 py-16 text-foreground relative">
-    <div class="mx-auto max-w-6xl px-5">
+  <footer class="border-t border-border bg-background/95 pt-16 pb-24 sm:pb-16 text-foreground relative">
+    <div class="mx-auto max-w-6xl min-[1367px]:max-w-none px-5 min-[1367px]:px-12 2xl:px-20">
       <div class="grid gap-10 md:grid-cols-12 items-start">
 
         <!-- Coluna 1: Marca & Apresentação (4 Colunas) -->
@@ -169,7 +169,7 @@
       </div>
 
       <!-- Divisor e Copyright -->
-      <div class="mt-12 flex flex-col items-center justify-between gap-4 border-t border-border/50 pt-8 sm:flex-row text-xs text-muted-foreground">
+      <div class="mt-12 flex flex-col items-center justify-between gap-4 border-t border-border/50 pt-8 sm:flex-row sm:pr-20 text-xs text-muted-foreground">
         <p>© 2026 Treino Pesado Academia. Todos os direitos reservados.</p>
         <p>Desenvolvido por <a href="https://github.com/daviniccacio" target="_blank" rel="noopener noreferrer" class="text-primary hover:underline font-medium">Davi Nicacio</a></p>
 

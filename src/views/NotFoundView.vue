@@ -38,7 +38,7 @@
         </router-link>
 
         <a 
-          href="https://wa.me/5585900000000?text=Ol%C3%A1!%20Encontrei%20um%20link%20quebrado%20no%20site." 
+          href="https://wa.me/5599984079671?text=Ol%C3%A1!%20Encontrei%20um%20link%20quebrado%20no%20site." 
           target="_blank" 
           rel="noopener noreferrer" 
           class="w-full sm:w-auto rounded-sm border border-border bg-surface px-6 py-3.5 font-display text-xs font-bold uppercase text-muted-foreground transition-colors hover:border-primary hover:text-primary text-center"

@@ -1,7 +1,7 @@
 <template>
-  <section id="duvidas" class="mx-auto bg-surface px-5 py-24">
+  <section id="duvidas" class="mx-auto bg-surface px-5 min-[1367px]:px-12 2xl:px-20 py-14 md:py-16">
     <!-- Cabeçalho Pôster Superior (Coluna Única) -->
-    <div class="relative mx-auto max-w-6xl px-5 mb-12 border-b border-border pb-8 flex flex-col md:flex-row md:items-end justify-between gap-6">
+    <div class="relative mx-auto max-w-6xl min-[1367px]:max-w-none mb-12 border-b border-border pb-8 flex flex-col md:flex-row md:items-end justify-between gap-6">
       <div class="space-y-3 max-w-xl">
         <span class="inline-block bg-primary px-3 py-1 font-display text-xs font-black uppercase text-primary-foreground">
           Dúvidas Frequentes
@@ -13,7 +13,7 @@
     </div>
 
     <!-- Lista de Acordeões Editoriais em Coluna Única -->
-    <div class="space-y-4 relative mx-auto max-w-6xl px-5">
+    <div class="space-y-4 relative mx-auto max-w-6xl min-[1367px]:max-w-none">
       <div 
         v-for="(item, index) in faqList" 
         :key="index"

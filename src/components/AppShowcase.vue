@@ -1,6 +1,6 @@
 <template>
-  <section id="aplicativo" ref="sectionRef" class="border-y border-border bg-surface pt-16 pb-0.5 py-24 overflow-hidden">
-    <div class="mx-auto grid max-w-6xl items-center gap-12 px-5 md:grid-cols-2">
+  <section id="aplicativo" ref="sectionRef" class="border-y border-border bg-surface py-14 md:py-16 overflow-hidden">
+    <div class="mx-auto grid max-w-6xl min-[1367px]:max-w-none items-center gap-10 md:gap-12 px-5 min-[1367px]:px-12 2xl:px-20 md:grid-cols-2">
 
       <!-- Esquerda: Informações e Download -->
       <div class="space-y-6">
@@ -61,14 +61,14 @@
       </div>
 
       <!-- Direita: Apresentação Tripla dos Celulares (Escala ajustada no mobile para não cortar) -->
-      <div class="group relative flex min-h-100 md:min-h-135 items-center justify-center cursor-pointer scale-[0.70] sm:scale-100 origin-center transition-transform"
+      <div class="group relative flex h-[340px] xs:h-[390px] sm:h-[480px] md:h-135 items-center justify-center cursor-pointer scale-[0.62] xs:scale-[0.72] sm:scale-90 md:scale-100 origin-center transition-transform"
         @mouseenter="isHovered = true" @mouseleave="isHovered = false">
 
         <!-- 1. CELULAR DA ESQUERDA -->
         <div
           class="absolute z-10 h-110 w-55 rounded-[2.5rem] border-[6px] border-secondary bg-background p-2 shadow-xl transition-all duration-700 ease-in-out"
           :class="(isRevealed || isHovered)
-            ? 'opacity-90 -translate-x-28 md:-translate-x-36 -rotate-12 scale-90'
+            ? 'opacity-90 -translate-x-24 xs:-translate-x-28 md:-translate-x-36 -rotate-12 scale-90'
             : 'opacity-0 translate-x-0 rotate-0 scale-75 pointer-events-none'">
           <div class="absolute top-3 left-1/2 -translate-x-1/2 h-3 w-12 rounded-full bg-secondary z-20"></div>
           <div class="h-full w-full overflow-hidden rounded-4xl bg-[#f8f9fa] flex items-center justify-center">
@@ -93,7 +93,7 @@
         <div
           class="absolute z-10 h-110 w-55 rounded-[2.5rem] border-[6px] border-secondary bg-background p-2 shadow-xl transition-all duration-700 ease-in-out"
           :class="(isRevealed || isHovered)
-            ? 'opacity-90 translate-x-28 md:translate-x-36 rotate-12 scale-90'
+            ? 'opacity-90 translate-x-24 xs:translate-x-28 md:translate-x-36 rotate-12 scale-90'
             : 'opacity-0 translate-x-0 rotate-0 scale-75 pointer-events-none'">
           <div class="absolute top-3 left-1/2 -translate-x-1/2 h-3 w-12 rounded-full bg-secondary z-20"></div>
           <div class="h-full w-full overflow-hidden rounded-4xl bg-[#f8f9fa] flex items-center justify-center">

@@ -7,23 +7,23 @@
   >
     <!-- Contêiner com altura retrátil dinâmica -->
     <div 
-      class="mx-auto flex max-w-7xl items-center justify-between px-4 sm:px-6 md:px-12 transition-all duration-300"
+      class="mx-auto flex max-w-6xl min-[1367px]:max-w-none items-center justify-between gap-3 px-4 sm:px-6 md:px-12 min-[1367px]:px-12 2xl:px-20 transition-all duration-300"
       :class="isScrolled ? 'h-12' : 'h-16'"
     >
 
       <!-- Logo e Nome da Academia (Ajustado para aparecer no telemóvel) -->
-      <a href="#topo" class="flex items-center gap-2 transition-transform hover:opacity-95">
+      <a href="#topo" class="flex min-w-0 items-center gap-2 transition-transform hover:opacity-95">
         <img
           src="/assets/img/logo-treino-pesado-icon.png"
           alt="Treino Pesado Academia" 
           width="180" 
           height="44" 
-          class="w-auto transition-all duration-300 object-contain"
+          class="w-auto shrink-0 transition-all duration-300 object-contain"
           :class="isScrolled ? 'h-7 sm:h-9' : 'h-9 sm:h-11'" 
         />
         <!-- Nome visível em telas pequenas e grandes -->
         <span 
-          class="font-display font-black uppercase text-white transition-all duration-300 leading-tight text-xs xs:text-sm sm:text-base md:text-lg"
+          class="truncate font-display font-black uppercase text-white transition-all duration-300 leading-tight text-xs xs:text-sm sm:text-base md:text-lg"
         >
           Treino Pesado <span class="text-primary">Academia</span>
         </span>
@@ -58,7 +58,7 @@
       <!-- Botão Menu Mobile (Ícone de 3 Listras / X) -->
       <button 
         @click="isMobileMenuOpen = !isMobileMenuOpen"
-        class="md:hidden flex h-9 w-9 items-center justify-center rounded-sm border border-primary/40 bg-surface/60 text-primary transition-all duration-300 hover:border-primary focus:outline-none"
+        class="md:hidden shrink-0 flex h-9 w-9 items-center justify-center rounded-sm border border-primary/40 bg-surface/60 text-primary transition-all duration-300 hover:border-primary focus:outline-none"
         :aria-label="isMobileMenuOpen ? 'Fechar Menu' : 'Abrir Menu'"
       >
         <svg 
@@ -107,7 +107,7 @@
         </a>
 
         <a 
-          href="https://wa.me/5585900000000?text=Ol%C3%A1!%20Quero%20saber%20mais%20sobre%20a%20Treino%20Pesado"
+          href="https://wa.me/5599984079671?text=Ol%C3%A1!%20Quero%20saber%20mais%20sobre%20a%20Treino%20Pesado"
           target="_blank" 
           rel="noreferrer"
           class="mt-2 text-center rounded-sm bg-primary px-4 py-2.5 font-bold text-sm text-primary-foreground shadow-[0_0_12px_rgba(0,230,91,0.3)]"
@@ -183,7 +183,7 @@ onUnmounted(() => {
 .slide-down-enter-active,
 .slide-down-leave-active {
   transition: all 0.35s cubic-bezier(0.16, 1, 0.3, 1);
-  max-height: 320px;
+  max-height: 420px;
   opacity: 1;
   overflow: hidden;
 }

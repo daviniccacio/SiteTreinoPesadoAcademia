@@ -1,5 +1,5 @@
 <template>
-  <section id="planos" class="mx-auto max-w-6xl px-5 py-24">
+  <section id="planos" class="mx-auto max-w-6xl min-[1367px]:max-w-none px-5 min-[1367px]:px-12 2xl:px-20 py-14 md:py-16">
     <div class="mb-12 flex flex-col items-start justify-between gap-4 md:flex-row md:items-end">
       <div>
         <span class="inline-block bg-primary px-3 py-1 font-display text-xs font-black uppercase text-primary-foreground">
@@ -14,7 +14,7 @@
       </p>
     </div>
 
-    <div class="grid gap-8 md:grid-cols-3 pt-4">
+    <div class="grid gap-10 md:gap-8 md:grid-cols-3 pt-6 md:pt-4">
       <!-- Diária -->
       <div class="relative flex flex-col justify-between border-2 border-border rounded-lg bg-surface p-8 shadow-[6px_6px_0px_0px_rgba(255,255,255,0.1)] transition-transform hover:-translate-y-1">
         <div>

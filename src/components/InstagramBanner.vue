@@ -1,6 +1,6 @@
 <template>
-  <section class="py-16 px-5 bg-surface border-y border-border">
-    <div class="mx-auto max-w-5xl rounded-xl border border-border bg-surface p-8 md:p-12 shadow-2xl relative overflow-hidden">
+  <section class="py-10 md:py-12 px-5 min-[1367px]:px-12 2xl:px-20 bg-surface border-y border-border">
+    <div class="mx-auto max-w-6xl min-[1367px]:max-w-none rounded-xl border border-border bg-surface p-8 md:p-12 shadow-2xl relative overflow-hidden">
 
       <div class="flex flex-col md:flex-row items-start md:items-center justify-between gap-8">
         <div class="space-y-3 max-w-xl">

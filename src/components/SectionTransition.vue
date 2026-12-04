@@ -30,17 +30,18 @@ const animationClass = computed(() => {
 })
 
 onMounted(() => {
-  // IntersectionObserver contínuo sem 'unobserve'
   observer = new IntersectionObserver(
     (entries) => {
       entries.forEach((entry) => {
-        // Atualiza isVisible continuamente: true quando visível, false quando fora da tela
-        isVisible.value = entry.isIntersecting
+        if (entry.isIntersecting) {
+          isVisible.value = true
+          observer.unobserve(entry.target)
+        }
       })
     },
     { 
-      threshold: 0.15, // Dispara quando 15% do elemento estiver visível na janela
-      rootMargin: '-20px 0px -20px 0px' // Margem que previne disparos falsos nas bordas da tela
+      threshold: 0.05,
+      rootMargin: '0px 0px -20px 0px'
     }
   )
 

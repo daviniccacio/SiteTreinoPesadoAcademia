@@ -4,6 +4,7 @@
 @theme {
   --font-sans: 'Inter', sans-serif;
   --font-display: 'Outfit', sans-serif;
+  --breakpoint-xs: 24rem;
 
   --color-background: #131315;
   --color-surface: #1b1b1d;
@@ -75,7 +76,7 @@ h1, h2, h3, h4, h5, h6 {
 .faq-expand-enter-active,
 .faq-expand-leave-active {
   transition: all 0.3s ease-in-out;
-  max-height: 200px;
+  max-height: 500px;
   opacity: 1;
   overflow: hidden;
 }

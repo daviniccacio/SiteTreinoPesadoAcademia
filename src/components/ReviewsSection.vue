@@ -1,5 +1,5 @@
 <template>
-  <section id="avaliacoes" class="mx-auto max-w-6xl px-5 py-24">
+  <section id="avaliacoes" class="mx-auto max-w-6xl min-[1367px]:max-w-none px-5 min-[1367px]:px-12 2xl:px-20 py-14 md:py-16">
     <!-- Cabeçalho Editorial com Média de Notas do Google -->
     <div class="mb-12 flex flex-col md:flex-row md:items-end justify-between gap-6 border-b border-border pb-8">
       <div class="space-y-3">
