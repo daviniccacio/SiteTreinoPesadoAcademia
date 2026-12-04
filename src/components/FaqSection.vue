@@ -22,6 +22,7 @@
       >
         <button 
           @click="toggleFaq(index)" 
+          :aria-expanded="openIndex === index"
           class="flex w-full items-center justify-between p-6 text-left font-display text-base md:text-lg font-bold uppercase cursor-pointer"
         >
           <span class="flex items-center gap-3">
@@ -54,8 +55,8 @@ const openIndex = ref(0)
 
 const faqList = [
   {
-    question: 'Preciso fazer matrícula?',
-    answer: 'Sim. Você escolhe o plano de acordo com o que deseja, realizar a matrícula e já pode começar a treinar.'
+    question: 'Preciso pagar matrícula?',
+    answer: 'Não cobramos taxa de matrícula! Você faz apenas um cadastro rápido, escolhe o seu plano (mensalidade por R$ 80) e já pode começar a treinar.'
   },
   {
     question: 'Tem profissional pra me orientar?',
