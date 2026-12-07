@@ -12,7 +12,7 @@
     >
 
       <!-- Logo e Nome da Academia (Ajustado para aparecer no telemóvel) -->
-      <a href="#topo" class="flex min-w-0 items-center gap-2 transition-transform hover:opacity-95">
+      <a href="#topo" @click.prevent="scrollToSection('topo')" class="flex min-w-0 items-center gap-2 transition-transform hover:opacity-95">
         <img
           src="/assets/img/logo-treino-pesado-icon.png"
           alt="Treino Pesado Academia" 
@@ -35,6 +35,7 @@
           v-for="item in navItems" 
           :key="item.id" 
           :href="item.href"
+          @click.prevent="scrollToSection(item.id)"
           class="font-medium transition-all duration-300 relative py-1" 
           :class="activeSection === item.id
             ? 'active-glow scale-110 font-bold'
@@ -96,7 +97,7 @@
         <a 
           v-for="item in navItems" 
           :key="item.id" 
-          @click="isMobileMenuOpen = false" 
+          @click.prevent="scrollToSection(item.id)" 
           :href="item.href"
           class="font-medium py-1.5 transition-all duration-300 text-sm" 
           :class="activeSection === item.id
@@ -135,6 +136,18 @@ const navItems = [
 ]
 
 let sectionObserver = null
+
+function scrollToSection(id) {
+  isMobileMenuOpen.value = false
+  if (id === 'topo') {
+    window.scrollTo({ top: 0, behavior: 'smooth' })
+    return
+  }
+  const element = document.getElementById(id)
+  if (element) {
+    element.scrollIntoView({ behavior: 'smooth', block: 'start' })
+  }
+}
 
 function onScroll() {
   isScrolled.value = window.scrollY > 50

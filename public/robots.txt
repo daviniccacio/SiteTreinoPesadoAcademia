@@ -2,5 +2,4 @@
 User-agent: *
 Allow: /
 
-# Descomenta a linha abaixo e insere o teu domínio real quando o site estiver online
-# Sitemap: https://treinopesadoacademia.com.br/sitemap.xml
+Sitemap: https://treinopesadoacademia.com.br/sitemap.xml

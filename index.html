@@ -21,8 +21,10 @@
       gtag('config', 'G-P62FZPK9MB', { send_page_view: false });
     </script>
 
-    <!-- 2. OPEN GRAPH (Otimização para partilha no WhatsApp e Redes Sociais) -->
+    <!-- 2. OPEN GRAPH E NOME DO SITE NO GOOGLE -->
     <link rel="canonical" href="https://treinopesadoacademia.com.br/" />
+    <meta name="application-name" content="Treino Pesado Academia" />
+    <meta property="og:site_name" content="Treino Pesado Academia" />
     <meta property="og:title" content="Treino Pesado Academia | São Mateus do Maranhão" />
     <meta property="og:description" content="Estrutura completa, galera que treina sério e preço que cabe no bolso. Mensalidade por apenas R$ 80." />
     <meta property="og:url" content="https://treinopesadoacademia.com.br/" />
@@ -32,6 +34,48 @@
     <meta property="og:type" content="website" />
     <meta property="og:locale" content="pt_BR" />
     <meta name="twitter:card" content="summary_large_image" />
+
+    <!-- Dados Estruturados (Schema.org) para exibir "Treino Pesado Academia" como Nome do Site no Google -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "WebSite",
+            "name": "Treino Pesado Academia",
+            "alternateName": ["Treino Pesado", "Treino Pesado Academia São Mateus do Maranhão"],
+            "url": "https://treinopesadoacademia.com.br/"
+          },
+          {
+            "@type": "ExerciseGym",
+            "name": "Treino Pesado Academia",
+            "url": "https://treinopesadoacademia.com.br/",
+            "image": "https://treinopesadoacademia.com.br/assets/img/og-image.jpg",
+            "telephone": "+55-99-98407-9671",
+            "priceRange": "R$ 10 - R$ 80",
+            "address": {
+              "@type": "PostalAddress",
+              "streetAddress": "R. Santo Antônio, 19",
+              "addressLocality": "São Mateus do Maranhão",
+              "addressRegion": "MA",
+              "postalCode": "65470-000",
+              "addressCountry": "BR"
+            },
+            "openingHoursSpecification": [
+              {
+                "@type": "OpeningHoursSpecification",
+                "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+                "opens": "06:00",
+                "closes": "21:00"
+              }
+            ],
+            "sameAs": [
+              "https://www.instagram.com/treinopesadoa/"
+            ]
+          }
+        ]
+      }
+    </script>
 
     <!-- 3. DECLARAÇÃO DO FAVICON -->
     <link rel="icon" type="image/png" href="/assets/img/logo-treino-pesado-icon.png" />

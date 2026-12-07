@@ -33,14 +33,11 @@ onMounted(() => {
   observer = new IntersectionObserver(
     (entries) => {
       entries.forEach((entry) => {
-        if (entry.isIntersecting) {
-          isVisible.value = true
-          observer.unobserve(entry.target)
-        }
+        isVisible.value = entry.isIntersecting
       })
     },
     { 
-      threshold: 0.05,
+      threshold: 0.08,
       rootMargin: '0px 0px -20px 0px'
     }
   )
