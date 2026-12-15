@@ -35,3 +35,5 @@ pnpm-debug.log*
 .temp/
 
 .vscode 
+
+GEMINI.md

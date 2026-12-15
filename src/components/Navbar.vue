@@ -8,18 +8,19 @@
     <!-- Contêiner com altura retrátil dinâmica -->
     <div 
       class="mx-auto flex max-w-6xl min-[1367px]:max-w-none items-center justify-between gap-3 px-4 sm:px-6 md:px-12 min-[1367px]:px-12 2xl:px-20 transition-all duration-300"
-      :class="isScrolled ? 'h-12' : 'h-16'"
+      :class="isScrolled ? 'h-14' : 'h-16'"
     >
 
-      <!-- Logo e Nome da Academia (Ajustado para aparecer no telemóvel) -->
-      <a href="#topo" @click.prevent="scrollToSection('topo')" class="flex min-w-0 items-center gap-2 transition-transform hover:opacity-95">
+      <!-- Logo e Nome da Academia -->
+      <a href="#topo" @click.prevent="scrollToSection('topo')" class="flex min-w-0 items-center gap-2.5 sm:gap-3 transition-transform hover:opacity-95">
         <img
-          src="/assets/img/logo-treino-pesado-icon.png"
-          alt="Treino Pesado Academia" 
-          width="180" 
-          height="44" 
+          src="/assets/img/logo-treino-pesado-icon2.png"
+          alt=""
+          aria-hidden="true"
+          width="54" 
+          height="54" 
           class="w-auto shrink-0 transition-all duration-300 object-contain"
-          :class="isScrolled ? 'h-7 sm:h-9' : 'h-9 sm:h-11'" 
+          :class="isScrolled ? 'h-8 sm:h-9' : 'h-10 sm:h-11 md:h-12'" 
         />
         <!-- Nome visível em telas pequenas e grandes -->
         <span 
@@ -50,7 +51,7 @@
           target="_blank" 
           rel="noreferrer"
           class="rounded-sm bg-primary font-bold text-primary-foreground transition-all duration-300 hover:opacity-90 shadow-[0_0_12px_rgba(0,230,91,0.3)]"
-          :class="isScrolled ? 'px-3 py-1.5 text-xs' : 'px-4 py-2 text-sm'"
+          :class="isScrolled ? 'px-3.5 py-1.5 text-xs' : 'px-4 py-2 text-sm'"
         >
           Nosso WhatsApp
         </a>
