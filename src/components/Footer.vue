@@ -1,21 +1,15 @@
 <template>
-  <footer class="border-t border-border bg-background/95 pt-16 pb-24 sm:pb-16 text-foreground relative">
+  <footer class="border-t border-border bg-background/95 pt-12 pb-10 sm:pt-16 sm:pb-16 text-foreground relative">
     <div class="mx-auto max-w-6xl min-[1367px]:max-w-none px-5 min-[1367px]:px-12 2xl:px-20">
-      <div class="grid gap-10 md:grid-cols-12 items-start">
+      <div class="grid gap-8 sm:gap-10 md:grid-cols-12 items-start">
 
         <!-- Coluna 1: Marca & Apresentação (4 Colunas) -->
-        <div class="space-y-4 md:col-span-4">
-          <!-- Logótipo Oficial -->
-          <a href="#topo" class="inline-block transition-transform hover:scale-105 duration-300">
-            <img 
-              src="/assets/img/logo-treino-pesado-icon.png" 
-              alt="Treino Pesado Academia" 
-              width="200" 
-              height="200"
-              class="h-20 w-auto object-contain drop-shadow-[0_0_12px_rgba(0,230,91,0.2)]" 
-              loading="lazy"
-              decoding="async" 
-            />
+        <div class="space-y-3.5 md:col-span-4">
+          <a 
+            href="#topo" 
+            class="inline-block font-display text-base font-black uppercase tracking-tight text-white transition-opacity hover:opacity-90"
+          >
+            Treino Pesado <span class="text-primary">Academia</span>
           </a>
 
           <!-- Slogan Profissional -->
@@ -24,11 +18,14 @@
             fichas 100% digitais e acompanhamento de verdade.
           </p>
 
-          <!-- Badge de Localização -->
-          <div class="inline-flex items-center gap-2 rounded-full border border-border bg-surface px-3 py-1.5 text-[11px] font-mono text-muted-foreground">
-            <span class="h-2 w-2 rounded-full bg-primary animate-pulse"></span>
+          <!-- Localização -->
+          <p class="inline-flex items-center gap-1.5 text-xs text-muted-foreground">
+            <svg class="h-3.5 w-3.5 shrink-0 text-primary" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M15 10.5a3 3 0 1 1-6 0 3 3 0 0 1 6 0Z" />
+              <path stroke-linecap="round" stroke-linejoin="round" d="M19.5 10.5c0 7.142-7.5 11.25-7.5 11.25S4.5 17.642 4.5 10.5a7.5 7.5 0 1 1 15 0Z" />
+            </svg>
             <span>São Mateus do Maranhão - MA</span>
-          </div>
+          </p>
         </div>
 
         <!-- Coluna 2: Navegação Rápida (2 Colunas) -->
@@ -78,7 +75,7 @@
           </ul>
         </div>
 
-        <!-- Coluna 3: Privacidade & Legal (3 Colunas - Nova) -->
+        <!-- Coluna 3: Privacidade & Legal (3 Colunas) -->
         <div class="space-y-3 md:col-span-3">
           <h2 class="font-display text-xs font-bold uppercase tracking-wider text-primary">Privacidade & Legal</h2>
           <ul class="space-y-2 text-xs text-muted-foreground">
@@ -123,7 +120,7 @@
               >
                 <div class="flex h-7 w-7 items-center justify-center rounded-md border border-border bg-surface text-muted-foreground transition-colors group-hover:border-primary/50 group-hover:text-primary">
                   <svg class="h-3.5 w-3.5 fill-current" viewBox="0 0 24 24">
-                    <path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981z"/>
+                    <path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981zm10.818-5.811c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/>
                   </svg>
                 </div>
                 <span>Atendimento WhatsApp</span>
@@ -169,7 +166,7 @@
       </div>
 
       <!-- Divisor e Copyright -->
-      <div class="mt-12 flex flex-col items-center justify-between gap-4 border-t border-border/50 pt-8 sm:flex-row sm:pr-20 text-xs text-muted-foreground">
+      <div class="mt-8 flex flex-col items-center justify-between gap-4 border-t border-border/50 pt-6 sm:mt-12 sm:flex-row sm:pt-8 sm:pr-20 text-xs text-muted-foreground">
         <p>© 2026 Treino Pesado Academia. Todos os direitos reservados.</p>
         <p>Desenvolvido por <a href="https://github.com/daviniccacio" target="_blank" rel="noopener noreferrer" class="text-primary hover:underline font-medium">Davi Nicacio</a></p>
 
