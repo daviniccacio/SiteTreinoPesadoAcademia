@@ -55,7 +55,7 @@ const openIndex = ref(0)
 
 const faqList = [
   {
-    question: 'Preciso pagar matrícula?',
+    question: 'Preciso pagar taxa de matrícula?',
     answer: 'Não cobramos taxa de matrícula! Você faz apenas um cadastro rápido, escolhe o seu plano (mensalidade por R$ 80) e já pode começar a treinar.'
   },
   {
